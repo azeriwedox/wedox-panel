@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEDOX PANEL</title>
+<style>
+body{background:#0b1120;color:white;font-family:Arial;padding:20px}
+header{color:#3185ff;font-size:24px;font-weight:bold}
+.panel{background:#151e30;padding:25px;border-radius:15px;margin-top:30px}
+input,button{width:100%;padding:15px;margin-top:10px;box-sizing:border-box;border-radius:8px}
+input{background:#0b1120;color:white;border:1px solid #38455e}
+button{background:#1677ff;color:white;border:0}
+</style>
+</head>
+<body>
+<header>WEDOX PANEL</header>
+<p>Hoş geldin, Wedox</p>
+<div class="panel">
+<h2>Sorgu İşlemleri</h2>
+<p> iletişim sorgulama</p>
+<input id="kod" placeholder="Ürün kodu">
+<button onclick="sorgula()">Sorgula</button>
+<p id="sonuc"></p>
+</div>
+<script>
+function sorgula(){
+let kod=document.getElementById("kod").value;
+document.getElementById("sonuc").innerText=
+kod==="123"?"Örnek ürün bulundu":"Kayıt bulunamadı";
+}
+</script>
+</body>
+</html>
